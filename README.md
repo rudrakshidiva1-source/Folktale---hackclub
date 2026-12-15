@@ -1,2 +1,9 @@
 # Folktale---hackclub
-Folktale is an interactive input game , where the user has to solve puzzles to obtain coins and escape through doors. It is made by python on vs code and includes variables , loops , functions , and conditionals.  
+Folktale is an interactive, text based adventure game developed using Python . The game places the player in a mysterious , unfamiliar environment where they must explore different rooms , solve puzzles and collect coins to unlock an exit door and escape. The game uses a decision based storyline, allowing players to choose where they want to go and which challenges they want to attempt. Every decision influences their progress, making the experience interactive rather than simply following a fixed sequence of instructions.
+The game begins with the player waking up in a strange and unfamiliar place. In front of them, they discover two possible paths: a giant locked door with two coin slots and a large, cavernous room.
+The player must decide whether to attempt to unlock the door immediately or explore the larger room in search of coins. However, escaping is not as simple as it first appears. 
+The giant door requires two coins to unlock, meaning the player must successfully complete challenges before they can leave.
+Inside the cavernous room, the player encounters two different puzzles - a mathematical or a word puzzle .
+The player is presented with the mathematical expression 3 + 4 * 2 and must select the correct answer from four multiple-choice options. This tests their understanding of mathematical order of operations.
+for the word puzzle the player must unscramble the letters cnorcoa to identify the animal name "raccoon". Successfully solving this challenge rewards them with another coin.
+The main objective of Folktale was to develop an interactive game using fundamental Python programming concepts. Through this project, I explored how variables, loops, conditional statements and user input can work together to create a functional game with a storyline, player choices and different outcomes.
